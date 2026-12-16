@@ -1,17 +1,17 @@
 class ClaudeDesktopUnofficial < Formula
   desc "Unofficial Linux packaging of Anthropic's Claude Desktop"
   homepage "https://github.com/aaddrick/claude-desktop-debian"
-  version "19.9903.1-3.3.25"
+  version "19.28495.1-3.3.26"
   # The license covers this project's packaging. The bundled Claude Desktop
   # application is Anthropic's proprietary software.
   license any_of: ["MIT", "Apache-2.0"]
 
   if Hardware::CPU.arm?
-    url "https://github.com/aaddrick/claude-desktop-debian/releases/download/v3.3.25%2Bclaude19.9903.1/claude-desktop-unofficial-19.9903.1-3.3.25-arm64.AppImage"
-    sha256 "4b27ed9bc385eaa995e23ac176c3289fd5a198ad34201e93c7be86d0d9eb8ec1"
+    url "https://github.com/aaddrick/claude-desktop-debian/releases/download/v3.3.26%2Bclaude19.28495.1/claude-desktop-unofficial-19.28495.1-3.3.26-arm64.AppImage"
+    sha256 "cfa37198ea070ddd76e7c9f0222faca33978c8caff11089fa8d7e97566486798"
   else
-    url "https://github.com/aaddrick/claude-desktop-debian/releases/download/v3.3.25%2Bclaude19.9903.1/claude-desktop-unofficial-19.9903.1-3.3.25-amd64.AppImage"
-    sha256 "ee010709963b5a2edfdf47e83a54e5a846d615fc4e46484f25416c480e88d62a"
+    url "https://github.com/aaddrick/claude-desktop-debian/releases/download/v3.3.26%2Bclaude19.28495.1/claude-desktop-unofficial-19.28495.1-3.3.26-amd64.AppImage"
+    sha256 "89f9c2a4f1fb1d1b48b682ee132143cb804c0bfe86489485d08df6593a9b01eb"
   end
 
   # Release tags look like v3.3.19+claude6.28899.6: the app version comes
